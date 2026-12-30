@@ -60,7 +60,7 @@ function moscure_products(): array
         ],
         'Moscure IPI' => [
             'label' => 'Indoor Unit',
-            'price' => 1699,
+            'price' => 1799,
             'image' => 'assets/img/moscure/ipi-product.png',
         ],
     ];
